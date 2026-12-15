@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article listed under preferred-citation."
+title: "Handover-Aware Sensing Resource Allocation for Multi-Vehicle ISAC-Aided 6G V2X Networks: MATLAB Simulation Code"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Khan
+    given-names: Sajjad Ahmad
+    email: sajjadahmad.khan@kocaeli.edu.tr
+    affiliation: "Department of Software Engineering, Faculty of Engineering, Kocaeli University, Türkiye"
+    orcid: "https://orcid.org/0000-0002-0787-1357"
+keywords:
+  - 6G V2X networks
+  - beam pre-positioning
+  - integrated sensing and communication (ISAC)
+  - predictive handover
+  - resource allocation
+abstract: >-
+  MATLAB code that reproduces the numerical results of the article
+  "Handover-Aware Sensing Resource Allocation for Multi-Vehicle ISAC-Aided
+  6G V2X Networks" (Physical Communication, 2026). A gNB with a monostatic
+  ISAC front end divides a finite sensing budget among vehicles to minimise
+  the expected beam-pointing error at the predicted handover instant,
+  weighted by each vehicle's handover probability. The code includes the
+  3GPP TR 38.901 UMi channel, a Markov blockage process, TR 37.885
+  urban-grid mobility, an IMM-EKF tracker, the allocation policies and the
+  system-level Monte Carlo evaluation.
+preferred-citation:
+  type: article
+  title: "Handover-Aware Sensing Resource Allocation for Multi-Vehicle ISAC-Aided 6G V2X Networks"
+  authors:
+    - family-names: Khan
+      given-names: Sajjad Ahmad
+      affiliation: "Department of Software Engineering, Faculty of Engineering, Kocaeli University, Türkiye"
+      orcid: "https://orcid.org/0000-0002-0787-1357"
+  journal: "Physical Communication"
+  publisher:
+    name: Elsevier
+  year: 2026
+  start: "103520"
+  doi: "10.1016/j.phycom.2026.103520"
+  url: "https://doi.org/10.1016/j.phycom.2026.103520"
